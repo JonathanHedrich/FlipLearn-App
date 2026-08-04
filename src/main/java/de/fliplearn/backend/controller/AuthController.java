@@ -1,12 +1,12 @@
 package de.fliplearn.backend.controller;
 
-import de.fliplearn.backend.dto.ForgotPasswordRequest;
+//import de.fliplearn.backend.dto.ForgotPasswordRequest;
 import de.fliplearn.backend.dto.GoogleLoginRequest;
 import de.fliplearn.backend.dto.LoginRequest;
 import de.fliplearn.backend.dto.LoginResponse;
 import de.fliplearn.backend.dto.RegisterRequest;
 import de.fliplearn.backend.dto.RegisterResponse;
-import de.fliplearn.backend.dto.ResetPasswordRequest;
+//import de.fliplearn.backend.dto.ResetPasswordRequest;
 import de.fliplearn.backend.service.AuthService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
@@ -44,19 +44,19 @@ public class AuthController {
         return authService.googleLogin(request);
     }
 
-    @PostMapping("/forgot-password")
-    @ResponseStatus(HttpStatus.NO_CONTENT)
-    public void forgotPassword(
-            @Valid @RequestBody ForgotPasswordRequest request
-    ) {
-        authService.forgotPassword(request);
-    }
+//    @PostMapping("/forgot-password")
+//    @ResponseStatus(HttpStatus.NO_CONTENT)
+//    public void forgotPassword(
+//            @Valid @RequestBody ForgotPasswordRequest request
+//    ) {
+//        authService.forgotPassword(request);
+//    }
 
-    @PostMapping("/reset-password")
-    @ResponseStatus(HttpStatus.NO_CONTENT)
-    public void resetPassword(
-            @Valid @RequestBody ResetPasswordRequest request
-    ) {
-        authService.resetPassword(request);
-    }
+//    @PostMapping("/reset-password")
+//    @ResponseStatus(HttpStatus.NO_CONTENT)
+//    public void resetPassword(
+//            @Valid @RequestBody ResetPasswordRequest request
+//    ) {
+//        authService.resetPassword(request);
+//    }
 }
